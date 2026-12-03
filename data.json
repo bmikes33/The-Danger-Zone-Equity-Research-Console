@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02 17:15 CDT",
+  "updated": "2026-12-03 21:20 CDT",
   "instruments": {
     "VIX": {
       "value": "N/A",
@@ -14,24 +14,24 @@
       "change": "0%"
     },
     "HYG": {
-      "value": "76.24",
-      "change": "-0.5%"
+      "value": "76.33",
+      "change": "+0.12%"
     },
     "LQD": {
-      "value": "102.85",
-      "change": "-1.08%"
+      "value": "102.91",
+      "change": "+0.06%"
     },
     "SPY": {
-      "value": "739.05",
-      "change": "+0.84%"
+      "value": "738.86",
+      "change": "-0.03%"
     },
     "QQQ": {
-      "value": "670.01",
-      "change": "+1.8%"
+      "value": "666.26",
+      "change": "-0.56%"
     },
     "DIA": {
-      "value": "509.16",
-      "change": "+0.34%"
+      "value": "512.61",
+      "change": "+0.68%"
     },
     "IWM": {
       "value": "N/A",
@@ -50,16 +50,16 @@
       "change": "0%"
     },
     "VLUE": {
-      "value": "N/A",
-      "change": "0%"
+      "value": "184.4",
+      "change": "-0.3%"
     },
     "BTC": {
-      "value": "59626.54",
-      "change": "+0.15%"
+      "value": "58856.59",
+      "change": "-1.29%"
     },
     "ETH": {
-      "value": "1661.6",
-      "change": "-0.11%"
+      "value": "1645",
+      "change": "-1.0%"
     },
     "Gold": {
       "value": "N/A",
@@ -82,20 +82,20 @@
       "change": "0%"
     },
     "XLK": {
-      "value": "N/A",
-      "change": "0%"
+      "value": "164.07",
+      "change": "-0.89%"
     },
     "XLV": {
-      "value": "N/A",
-      "change": "0%"
+      "value": "183.84",
+      "change": "+1.69%"
     },
     "XLF": {
-      "value": "N/A",
-      "change": "0%"
+      "value": "57.21",
+      "change": "+0.65%"
     },
     "XLE": {
-      "value": "N/A",
-      "change": "0%"
+      "value": "63.64",
+      "change": "+0.87%"
     },
     "XLI": {
       "value": "N/A",
@@ -146,8 +146,8 @@
       "change": "0%"
     },
     "USDJPY": {
-      "value": "160.72",
-      "change": "+0.69%"
+      "value": "160.58",
+      "change": "-0.09%"
     },
     "JP10Y": {
       "value": "N/A",
@@ -188,7 +188,7 @@
       "color": "#22C55E"
     },
     "SOFR": {
-      "value": "4.02",
+      "value": "3.99",
       "change": "N/A",
       "signal": "",
       "color": "#22C55E"
@@ -209,22 +209,22 @@
   "sectors": [
     {
       "s": "XLK",
-      "c": "N/A",
+      "c": "164.07",
       "clr": "#A78BFA"
     },
     {
       "s": "XLV",
-      "c": "N/A",
+      "c": "183.84",
       "clr": "#A78BFA"
     },
     {
       "s": "XLF",
-      "c": "N/A",
+      "c": "57.21",
       "clr": "#A78BFA"
     },
     {
       "s": "XLE",
-      "c": "N/A",
+      "c": "63.64",
       "clr": "#A78BFA"
     },
     {
