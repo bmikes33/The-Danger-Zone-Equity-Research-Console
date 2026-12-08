@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05 03:21 CDT",
+  "updated": "2026-12-08 07:25 CDT",
   "instruments": {
     "VIX": {
       "value": "N/A",
@@ -14,24 +14,24 @@
       "change": "0%"
     },
     "HYG": {
-      "value": "76.35",
-      "change": "+0.03%"
+      "value": "76.16",
+      "change": "-0.25%"
     },
     "LQD": {
-      "value": "103.24",
-      "change": "+0.26%"
+      "value": "103.21",
+      "change": "-0.03%"
     },
     "SPY": {
-      "value": "728.08",
-      "change": "-1.5%"
+      "value": "721.14",
+      "change": "-0.95%"
     },
     "QQQ": {
-      "value": "654.41",
-      "change": "-2.64%"
+      "value": "644.16",
+      "change": "-1.57%"
     },
     "DIA": {
-      "value": "507.56",
-      "change": "-0.81%"
+      "value": "504.42",
+      "change": "-0.62%"
     },
     "IWM": {
       "value": "N/A",
@@ -54,12 +54,12 @@
       "change": "0%"
     },
     "BTC": {
-      "value": "45429.12",
-      "change": "-13.88%"
+      "value": "47399.07",
+      "change": "+2.17%"
     },
     "ETH": {
-      "value": "1413.68",
-      "change": "-12.28%"
+      "value": "1441.86",
+      "change": "+0.77%"
     },
     "Gold": {
       "value": "N/A",
@@ -146,8 +146,8 @@
       "change": "0%"
     },
     "USDJPY": {
-      "value": "160.71",
-      "change": "-0.13%"
+      "value": "160.33",
+      "change": "-0.25%"
     },
     "JP10Y": {
       "value": "N/A",
@@ -188,7 +188,7 @@
       "color": "#22C55E"
     },
     "SOFR": {
-      "value": "3.93",
+      "value": "3.91",
       "change": "N/A",
       "signal": "",
       "color": "#22C55E"
@@ -200,7 +200,7 @@
       "color": "#22C55E"
     },
     "ETHBTC": {
-      "value": "0.0311",
+      "value": "0.0304",
       "change": "N/A",
       "signal": "",
       "color": "#F97316"
