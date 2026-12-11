@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10 10:10 CDT",
+  "updated": "2026-12-11 11:24 CDT",
   "instruments": {
     "VIX": {
       "value": "N/A",
@@ -14,24 +14,24 @@
       "change": "0%"
     },
     "HYG": {
-      "value": "76.34",
-      "change": "+0.17%"
+      "value": "75.95",
+      "change": "-0.51%"
     },
     "LQD": {
-      "value": "103.66",
-      "change": "+0.42%"
+      "value": "103.75",
+      "change": "+0.09%"
     },
     "SPY": {
-      "value": "724.75",
-      "change": "+0.05%"
+      "value": "703.5",
+      "change": "-2.93%"
     },
     "QQQ": {
-      "value": "653.69",
-      "change": "+0.61%"
+      "value": "632.6",
+      "change": "-3.23%"
     },
     "DIA": {
-      "value": "507.6",
-      "change": "+0.02%"
+      "value": "491.58",
+      "change": "-3.16%"
     },
     "IWM": {
       "value": "N/A",
@@ -54,12 +54,12 @@
       "change": "0%"
     },
     "BTC": {
-      "value": "50438.99",
-      "change": "+6.36%"
+      "value": "46884.03",
+      "change": "-7.05%"
     },
     "ETH": {
-      "value": "1510.08",
-      "change": "+5.74%"
+      "value": "1448.06",
+      "change": "-4.11%"
     },
     "Gold": {
       "value": "N/A",
@@ -146,8 +146,8 @@
       "change": "0%"
     },
     "USDJPY": {
-      "value": "161.09",
-      "change": "+0.22%"
+      "value": "161.56",
+      "change": "+0.29%"
     },
     "JP10Y": {
       "value": "N/A",
@@ -164,13 +164,13 @@
       "analysis": "ETH treasury + BTC dom \u2192 widen ladder strikes"
     },
     "WALCL": {
-      "value": "6737773",
+      "value": "6743107",
       "change": "N/A",
       "signal": "",
       "color": "#22C55E"
     },
     "TGA": {
-      "value": "944665",
+      "value": "823025",
       "change": "N/A",
       "signal": "",
       "color": "#22C55E"
@@ -182,7 +182,7 @@
       "color": "#22C55E"
     },
     "Reserves": {
-      "value": "2905422",
+      "value": "2992295",
       "change": "N/A",
       "signal": "",
       "color": "#22C55E"
@@ -194,13 +194,13 @@
       "color": "#22C55E"
     },
     "NetLiq": {
-      "value": "5793108.0",
+      "value": "5920082.0",
       "change": "N/A",
       "signal": "",
       "color": "#22C55E"
     },
     "ETHBTC": {
-      "value": "0.0299",
+      "value": "0.0309",
       "change": "N/A",
       "signal": "",
       "color": "#F97316"
