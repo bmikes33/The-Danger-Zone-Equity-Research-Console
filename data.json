@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15 15:55 CDT",
+  "updated": "2026-12-16 09:42 CDT",
   "instruments": {
     "VIX": {
       "value": "N/A",
@@ -14,24 +14,24 @@
       "change": "0%"
     },
     "HYG": {
-      "value": "76.1",
-      "change": "-0.03%"
+      "value": "76.07",
+      "change": "-0.04%"
     },
     "LQD": {
-      "value": "104",
-      "change": "+0.2%"
+      "value": "104.07",
+      "change": "+0.07%"
     },
     "SPY": {
-      "value": "697.43",
-      "change": "-1.11%"
+      "value": "688.57",
+      "change": "-1.27%"
     },
     "QQQ": {
-      "value": "631.8",
-      "change": "-1.37%"
+      "value": "626.53",
+      "change": "-0.83%"
     },
     "DIA": {
-      "value": "485.31",
-      "change": "-1.0%"
+      "value": "477.56",
+      "change": "-1.6%"
     },
     "IWM": {
       "value": "N/A",
@@ -54,12 +54,12 @@
       "change": "0%"
     },
     "BTC": {
-      "value": "45702.56",
-      "change": "-3.92%"
+      "value": "44237.8",
+      "change": "-3.2%"
     },
     "ETH": {
-      "value": "1383.54",
-      "change": "-5.82%"
+      "value": "1379.04",
+      "change": "-0.33%"
     },
     "Gold": {
       "value": "N/A",
@@ -146,16 +146,16 @@
       "change": "0%"
     },
     "USDJPY": {
-      "value": "161.76",
-      "change": "+0.22%"
+      "value": "161.79",
+      "change": "+0.02%"
     },
     "JP10Y": {
       "value": "N/A",
       "change": "0%"
     },
     "BMNR": {
-      "value": "11.31",
-      "change": "+0.0%",
+      "value": "N/A",
+      "change": "0%",
       "iv_rank": "85",
       "signal": "IV rank 85 \u2192 premium rich for short puts",
       "ladder_breakeven": "15% OTM",
@@ -200,7 +200,7 @@
       "color": "#22C55E"
     },
     "ETHBTC": {
-      "value": "0.0303",
+      "value": "0.0312",
       "change": "N/A",
       "signal": "",
       "color": "#F97316"
