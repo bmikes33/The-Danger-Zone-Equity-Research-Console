@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25 02:11 CDT",
+  "updated": "2026-12-26 02:02 CDT",
   "instruments": {
     "VIX": {
       "value": "N/A",
@@ -54,12 +54,12 @@
       "change": "0%"
     },
     "BTC": {
-      "value": "49181.35",
-      "change": "+4.63%"
+      "value": "49873.28",
+      "change": "+1.41%"
     },
     "ETH": {
-      "value": "1559.99",
-      "change": "+2.33%"
+      "value": "1588.06",
+      "change": "+1.8%"
     },
     "Gold": {
       "value": "N/A",
@@ -146,8 +146,8 @@
       "change": "0%"
     },
     "USDJPY": {
-      "value": "161.86",
-      "change": "+0.03%"
+      "value": "161.87",
+      "change": "+0.0%"
     },
     "JP10Y": {
       "value": "N/A",
@@ -200,7 +200,7 @@
       "color": "#22C55E"
     },
     "ETHBTC": {
-      "value": "0.0317",
+      "value": "0.0318",
       "change": "N/A",
       "signal": "",
       "color": "#F97316"
