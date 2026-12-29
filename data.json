@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26 02:02 CDT",
+  "updated": "2026-12-29 04:07 CDT",
   "instruments": {
     "VIX": {
       "value": "N/A",
@@ -14,24 +14,24 @@
       "change": "0%"
     },
     "HYG": {
-      "value": "76.37",
-      "change": "+0.22%"
+      "value": "76.29",
+      "change": "-0.1%"
     },
     "LQD": {
-      "value": "103.04",
-      "change": "+0.01%"
+      "value": "102.92",
+      "change": "-0.12%"
     },
     "SPY": {
-      "value": "740.23",
-      "change": "+0.79%"
+      "value": "738.58",
+      "change": "-0.22%"
     },
     "QQQ": {
-      "value": "680.84",
-      "change": "+0.53%"
+      "value": "678.67",
+      "change": "-0.32%"
     },
     "DIA": {
-      "value": "504.53",
-      "change": "+0.87%"
+      "value": "504.08",
+      "change": "-0.09%"
     },
     "IWM": {
       "value": "N/A",
@@ -42,24 +42,24 @@
       "change": "0%"
     },
     "MTUM": {
-      "value": "N/A",
-      "change": "0%"
+      "value": "67.49",
+      "change": "+0.04%"
     },
     "QUAL": {
-      "value": "N/A",
-      "change": "0%"
+      "value": "54.59",
+      "change": "+0.04%"
     },
     "VLUE": {
-      "value": "N/A",
-      "change": "0%"
+      "value": "183.18",
+      "change": "-0.5%"
     },
     "BTC": {
-      "value": "49873.28",
-      "change": "+1.41%"
+      "value": "48964.52",
+      "change": "-0.58%"
     },
     "ETH": {
-      "value": "1588.06",
-      "change": "+1.8%"
+      "value": "1572.88",
+      "change": "-0.32%"
     },
     "Gold": {
       "value": "N/A",
@@ -82,12 +82,12 @@
       "change": "0%"
     },
     "XLK": {
-      "value": "N/A",
-      "change": "0%"
+      "value": "167.34",
+      "change": "-0.13%"
     },
     "XLV": {
-      "value": "N/A",
-      "change": "0%"
+      "value": "181.35",
+      "change": "-0.07%"
     },
     "XLF": {
       "value": "N/A",
@@ -146,8 +146,8 @@
       "change": "0%"
     },
     "USDJPY": {
-      "value": "161.87",
-      "change": "+0.0%"
+      "value": "162.59",
+      "change": "+0.42%"
     },
     "JP10Y": {
       "value": "N/A",
@@ -164,13 +164,13 @@
       "analysis": "ETH treasury + BTC dom \u2192 widen ladder strikes"
     },
     "WALCL": {
-      "value": "6749679",
+      "value": "6758063",
       "change": "N/A",
       "signal": "",
       "color": "#22C55E"
     },
     "TGA": {
-      "value": "924399",
+      "value": "872525",
       "change": "N/A",
       "signal": "",
       "color": "#22C55E"
@@ -182,25 +182,25 @@
       "color": "#22C55E"
     },
     "Reserves": {
-      "value": "2995713",
+      "value": "2950373",
       "change": "N/A",
       "signal": "",
       "color": "#22C55E"
     },
     "SOFR": {
-      "value": "4.19",
+      "value": "4.22",
       "change": "N/A",
       "signal": "",
       "color": "#22C55E"
     },
     "NetLiq": {
-      "value": "5825280.0",
+      "value": "5885538.0",
       "change": "N/A",
       "signal": "",
       "color": "#22C55E"
     },
     "ETHBTC": {
-      "value": "0.0318",
+      "value": "0.0321",
       "change": "N/A",
       "signal": "",
       "color": "#F97316"
@@ -209,12 +209,12 @@
   "sectors": [
     {
       "s": "XLK",
-      "c": "N/A",
+      "c": "167.34",
       "clr": "#A78BFA"
     },
     {
       "s": "XLV",
-      "c": "N/A",
+      "c": "181.35",
       "clr": "#A78BFA"
     },
     {
