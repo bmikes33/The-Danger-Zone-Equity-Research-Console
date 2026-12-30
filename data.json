@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29 04:07 CDT",
+  "updated": "2026-12-30 02:27 CDT",
   "instruments": {
     "VIX": {
       "value": "N/A",
@@ -14,24 +14,24 @@
       "change": "0%"
     },
     "HYG": {
-      "value": "76.29",
-      "change": "-0.1%"
+      "value": "76.28",
+      "change": "-0.01%"
     },
     "LQD": {
-      "value": "102.92",
-      "change": "-0.12%"
+      "value": "102.78",
+      "change": "-0.14%"
     },
     "SPY": {
-      "value": "738.58",
-      "change": "-0.22%"
+      "value": "736.27",
+      "change": "-0.31%"
     },
     "QQQ": {
-      "value": "678.67",
-      "change": "-0.32%"
+      "value": "674.72",
+      "change": "-0.58%"
     },
     "DIA": {
-      "value": "504.08",
-      "change": "-0.09%"
+      "value": "503.8",
+      "change": "-0.06%"
     },
     "IWM": {
       "value": "N/A",
@@ -42,24 +42,24 @@
       "change": "0%"
     },
     "MTUM": {
-      "value": "67.49",
-      "change": "+0.04%"
+      "value": "N/A",
+      "change": "0%"
     },
     "QUAL": {
-      "value": "54.59",
-      "change": "+0.04%"
+      "value": "N/A",
+      "change": "0%"
     },
     "VLUE": {
-      "value": "183.18",
-      "change": "-0.5%"
+      "value": "N/A",
+      "change": "0%"
     },
     "BTC": {
-      "value": "48964.52",
-      "change": "-0.58%"
+      "value": "48029.25",
+      "change": "-1.91%"
     },
     "ETH": {
-      "value": "1572.88",
-      "change": "-0.32%"
+      "value": "1535.93",
+      "change": "-2.35%"
     },
     "Gold": {
       "value": "N/A",
@@ -82,12 +82,12 @@
       "change": "0%"
     },
     "XLK": {
-      "value": "167.34",
-      "change": "-0.13%"
+      "value": "N/A",
+      "change": "0%"
     },
     "XLV": {
-      "value": "181.35",
-      "change": "-0.07%"
+      "value": "N/A",
+      "change": "0%"
     },
     "XLF": {
       "value": "N/A",
@@ -146,8 +146,8 @@
       "change": "0%"
     },
     "USDJPY": {
-      "value": "162.59",
-      "change": "+0.42%"
+      "value": "162.72",
+      "change": "+0.08%"
     },
     "JP10Y": {
       "value": "N/A",
@@ -200,7 +200,7 @@
       "color": "#22C55E"
     },
     "ETHBTC": {
-      "value": "0.0321",
+      "value": "0.032",
       "change": "N/A",
       "signal": "",
       "color": "#F97316"
@@ -209,12 +209,12 @@
   "sectors": [
     {
       "s": "XLK",
-      "c": "167.34",
+      "c": "N/A",
       "clr": "#A78BFA"
     },
     {
       "s": "XLV",
-      "c": "181.35",
+      "c": "N/A",
       "clr": "#A78BFA"
     },
     {
