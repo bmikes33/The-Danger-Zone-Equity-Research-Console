@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31 02:12 CDT",
+  "updated": "2027-01-01 02:28 CDT",
   "instruments": {
     "VIX": {
       "value": "N/A",
@@ -14,24 +14,24 @@
       "change": "0%"
     },
     "HYG": {
-      "value": "76.08",
-      "change": "-0.26%"
+      "value": "75.58",
+      "change": "-0.66%"
     },
     "LQD": {
-      "value": "102.67",
-      "change": "-0.11%"
+      "value": "101.57",
+      "change": "-1.07%"
     },
     "SPY": {
-      "value": "729.61",
-      "change": "-0.9%"
+      "value": "723.41",
+      "change": "-0.85%"
     },
     "QQQ": {
-      "value": "669.63",
-      "change": "-0.75%"
+      "value": "662.52",
+      "change": "-1.06%"
     },
     "DIA": {
-      "value": "498.8",
-      "change": "-0.99%"
+      "value": "494.26",
+      "change": "-0.91%"
     },
     "IWM": {
       "value": "N/A",
@@ -54,12 +54,12 @@
       "change": "0%"
     },
     "BTC": {
-      "value": "49949.03",
-      "change": "+4.0%"
+      "value": "49315.76",
+      "change": "-1.27%"
     },
     "ETH": {
-      "value": "1594.31",
-      "change": "+3.8%"
+      "value": "1597.38",
+      "change": "+0.19%"
     },
     "Gold": {
       "value": "N/A",
@@ -146,16 +146,16 @@
       "change": "0%"
     },
     "USDJPY": {
-      "value": "162.42",
-      "change": "-0.19%"
+      "value": "162.86",
+      "change": "+0.27%"
     },
     "JP10Y": {
       "value": "N/A",
       "change": "0%"
     },
     "BMNR": {
-      "value": "N/A",
-      "change": "0%",
+      "value": "12.71",
+      "change": "+1.27%",
       "iv_rank": "85",
       "signal": "IV rank 85 \u2192 premium rich for short puts",
       "ladder_breakeven": "15% OTM",
@@ -164,13 +164,13 @@
       "analysis": "ETH treasury + BTC dom \u2192 widen ladder strikes"
     },
     "WALCL": {
-      "value": "6758063",
+      "value": "6750637",
       "change": "N/A",
       "signal": "",
       "color": "#22C55E"
     },
     "TGA": {
-      "value": "872525",
+      "value": "925189",
       "change": "N/A",
       "signal": "",
       "color": "#22C55E"
@@ -182,25 +182,25 @@
       "color": "#22C55E"
     },
     "Reserves": {
-      "value": "2950373",
+      "value": "2962022",
       "change": "N/A",
       "signal": "",
       "color": "#22C55E"
     },
     "SOFR": {
-      "value": "4.21",
+      "value": "4.2",
       "change": "N/A",
       "signal": "",
       "color": "#22C55E"
     },
     "NetLiq": {
-      "value": "5885538.0",
+      "value": "5825448.0",
       "change": "N/A",
       "signal": "",
       "color": "#22C55E"
     },
     "ETHBTC": {
-      "value": "0.0319",
+      "value": "0.0324",
       "change": "N/A",
       "signal": "",
       "color": "#F97316"
