@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01 02:28 CDT",
+  "updated": "2027-01-02 02:26 CDT",
   "instruments": {
     "VIX": {
       "value": "N/A",
@@ -54,12 +54,12 @@
       "change": "0%"
     },
     "BTC": {
-      "value": "49315.76",
-      "change": "-1.27%"
+      "value": "47320.01",
+      "change": "-4.05%"
     },
     "ETH": {
-      "value": "1597.38",
-      "change": "+0.19%"
+      "value": "1548.18",
+      "change": "-3.08%"
     },
     "Gold": {
       "value": "N/A",
@@ -147,15 +147,15 @@
     },
     "USDJPY": {
       "value": "162.86",
-      "change": "+0.27%"
+      "change": "+-0.0%"
     },
     "JP10Y": {
       "value": "N/A",
       "change": "0%"
     },
     "BMNR": {
-      "value": "12.71",
-      "change": "+1.27%",
+      "value": "N/A",
+      "change": "0%",
       "iv_rank": "85",
       "signal": "IV rank 85 \u2192 premium rich for short puts",
       "ladder_breakeven": "15% OTM",
@@ -200,7 +200,7 @@
       "color": "#22C55E"
     },
     "ETHBTC": {
-      "value": "0.0324",
+      "value": "0.0327",
       "change": "N/A",
       "signal": "",
       "color": "#F97316"
